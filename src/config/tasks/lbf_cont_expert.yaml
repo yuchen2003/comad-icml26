@@ -1,0 +1,39 @@
+# ----- test lbf transfer setting config -----
+
+# get env information
+env: "gymma"
+
+# get task information
+task: "lbf_cont_expert"
+# define train tasks and test tasks
+train_tasks: [
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottom-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomleft-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomright-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-right-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-topright-v2",
+]
+train_tasks_data_quality: {
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottom-v2": "expert",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomleft-v2": "expert",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomright-v2": "expert",
+  "lbforaging:Foraging-5x5-2p-1f-coop-right-v2": "expert",
+  "lbforaging:Foraging-5x5-2p-1f-coop-topright-v2": "expert",
+}
+
+test_tasks: [
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottom-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomleft-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomright-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-right-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-topright-v2",
+]
+trans_tasks: [ # for transfer
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottom-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomleft-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-bottomright-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-right-v2",
+  "lbforaging:Foraging-5x5-2p-1f-coop-topright-v2",
+]
+
+pretrain_tasks: ['lbforaging:Foraging-5x5-2p-1f-coop-bottom-v2']

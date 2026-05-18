@@ -1,0 +1,45 @@
+# ----- test lbf transfer setting config -----
+
+# get task information
+task: "sc2_v2_zerg_cont"
+# define train tasks and test tasks
+train_tasks: [
+  "10gen_zerg_5_vs_5",
+  "10gen_zerg_6_vs_6",
+  "10gen_zerg_10_vs_10",
+  "10gen_zerg_20_vs_20",
+  "10gen_zerg_10_vs_11",
+  "10gen_zerg_20_vs_23",
+]
+
+train_tasks_data_quality: {
+  "10gen_zerg_5_vs_5": "expert",
+  "10gen_zerg_6_vs_6": "expert",
+  "10gen_zerg_10_vs_10": "expert",
+  "10gen_zerg_20_vs_20": "expert",
+  "10gen_zerg_10_vs_11": "expert",
+  "10gen_zerg_20_vs_23": "expert",
+}
+
+trans_tasks: [
+  "10gen_zerg_5_vs_5",
+  "10gen_zerg_6_vs_6",
+  "10gen_zerg_10_vs_10",
+  "10gen_zerg_20_vs_20",
+  "10gen_zerg_10_vs_11",
+  "10gen_zerg_20_vs_23",
+]
+
+test_tasks: [
+  "10gen_zerg_5_vs_5",
+  "10gen_zerg_6_vs_6",
+  "10gen_zerg_10_vs_10",
+  "10gen_zerg_20_vs_20",
+  "10gen_zerg_10_vs_11",
+  "10gen_zerg_20_vs_23",
+]
+
+pretrain_tasks: ['10gen_zerg_5_vs_5']
+
+id_length: 5
+max_agent: 31

@@ -1,0 +1,23 @@
+# ----- marine battle setting config -----
+
+# get env information
+env: "sc2"
+# get task information
+task: "sc2_sz_cont_medium"
+# define train tasks and test tasks
+train_tasks: ["1s1z", "2s3z", "2s4z", "3s5z", "4s4z", "2s1z_vs_3z", "2s2z_vs_4z", "4s4z_vs_8z"]
+train_tasks_data_quality: {
+    "1s1z": "medium",
+    "2s3z": "medium",
+    "2s4z": "medium",
+    "3s5z": "medium",
+    "4s4z": "medium",
+    "2s1z_vs_3z": "medium",
+    "2s2z_vs_4z": "medium",
+    "4s4z_vs_8z": "medium",
+}
+
+test_tasks: ["1s1z", "2s3z", "2s4z", "3s5z", "4s4z", "2s1z_vs_3z", "2s2z_vs_4z", "4s4z_vs_8z"]
+trans_tasks: ["1s1z", "2s3z", "2s4z", "3s5z", "4s4z", "2s1z_vs_3z", "2s2z_vs_4z", "4s4z_vs_8z"]
+
+pretrain_tasks: ["2s3z", "2s4z", "3s5z"]

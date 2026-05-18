@@ -1,0 +1,18 @@
+# ----- cn-medium setting config -----
+
+# get env information
+env: "grid_mpe"
+# get task information
+task: "cn_cont_medium"
+# define train tasks and test tasks
+train_tasks: ["cn-2", "cn-3", "cn-4", "cn-5"]
+train_tasks_data_quality: {
+    "cn-2": "medium",
+    "cn-3": "medium",
+    "cn-4": "medium",
+    "cn-5": "medium",
+}
+
+test_tasks: ["cn-2", "cn-3", "cn-4", "cn-5"]
+trans_tasks: ["cn-2", "cn-3", "cn-4", "cn-5"]
+pretrain_tasks: ['cn-2']
